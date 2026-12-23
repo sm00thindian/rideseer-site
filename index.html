@@ -13,15 +13,37 @@
   <div class="wrap">
     <header class="top">
       <a class="logo" href="./"><img src="favicon.svg" alt="">RideSeer</a>
-      <nav class="top"><a href="#how">Heads-ups</a><a href="guide.html">User guide</a><a href="privacy.html">Privacy</a></nav>
+      <nav class="top"><a href="#waitlist">Waitlist</a><a href="#how">Heads-ups</a><a href="guide.html">User guide</a><a href="privacy.html">Privacy</a></nav>
     </header>
 
     <main>
       <div class="hero">
         <h1>RideSeer <span>sees the road ahead,</span><br>so you can focus.</h1>
         <p class="lede">A hands-free co-pilot for motorcycles, trikes and off-road rigs. Seer watches the weather, the daylight and your fuel, gives you a heads-up when something looks worth knowing, and answers when you ask. No route needed, and it can keep watching from a saved forecast when the signal drops.</p>
-        <a class="cta" href="mailto:hello@rideseer.com?subject=RideSeer%20early%20access">Ask for early access</a>
-        <p class="note">Android, invite-only while we test. iPhone is in the works.</p>
+        <form id="waitlist" class="waitlist" novalidate>
+          <h2>Join the waitlist</h2>
+          <label class="field" for="wl-email">Email
+            <input id="wl-email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com">
+          </label>
+          <fieldset class="choice">
+            <legend>Your phone</legend>
+            <label><input type="radio" name="phone" value="android" required> Android</label>
+            <label><input type="radio" name="phone" value="iphone"> iPhone</label>
+          </fieldset>
+          <label class="field" for="wl-ride">What do you ride? <span class="opt">(optional)</span>
+            <select id="wl-ride" name="ride">
+              <option value="">Choose one</option>
+              <option value="motorcycle">Motorcycle</option>
+              <option value="trike">Trike or three-wheeler</option>
+              <option value="offroad">Dirt bike, dual-sport, ATV or side-by-side</option>
+              <option value="vehicle">Car, truck or rig without Android Auto or CarPlay</option>
+            </select>
+          </label>
+          <label class="hp" aria-hidden="true">Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label>
+          <button class="cta" type="submit">Join the waitlist</button>
+          <p class="note" id="wl-msg" role="status" aria-live="polite"></p>
+          <p class="note small">Android is invite-only while we test. iPhone comes next if enough riders want it, so tell us which phone you use. We'll only email you about RideSeer. See the <a href="privacy.html#waitlist">privacy policy</a>.</p>
+        </form>
         <img class="shot" src="img/rideseer-3up.png" alt="Three RideSeer screens: Seer giving a rain heads-up, an answer to &quot;Can I make it home before dark?&quot;, and gas stations ahead with an Add stop button">
       </div>
 
@@ -130,6 +152,12 @@
         <p class="lede" style="margin-left:0"><strong>Not for Android Auto or CarPlay.</strong> Cars with those already have Google's assistant or Siri on the steering wheel. RideSeer is for motorcycles, trikes, off-road vehicles, and vehicles without them.</p>
       </section>
 
+      <section class="again">
+        <h2>Want Seer riding with you?</h2>
+        <p class="lede">Join the waitlist and tell us which phone you use.</p>
+        <a class="cta" href="#waitlist">Join the waitlist</a>
+      </section>
+
       <section>
         <h2>How to use it</h2>
         <p class="lede" style="margin-left:0">Setup, talk buttons, what to ask Seer, heads-ups and troubleshooting are all in the <a href="guide.html">user guide</a>. Using RideSeer means agreeing to the <a href="terms.html">terms of use</a>.</p>
@@ -140,5 +168,6 @@
       <p>© 2026 RideSeer · <a href="guide.html">User guide</a> · <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a> · <a href="mailto:hello@rideseer.com">hello@rideseer.com</a></p>
     </footer>
   </div>
+  <script src="waitlist.js" defer></script>
 </body>
 </html>

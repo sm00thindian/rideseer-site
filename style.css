@@ -251,3 +251,106 @@ footer {
 footer a {
   color: var(--soft);
 }
+
+/* Waitlist form */
+.waitlist {
+  max-width: 460px;
+  margin: 8px auto 0;
+  padding: 22px 22px 14px;
+  background: var(--panel);
+  border-radius: 18px;
+  text-align: left;
+}
+
+.waitlist h2 {
+  font-size: 1.8rem;
+  text-align: center;
+}
+
+.waitlist .field {
+  display: block;
+  font-weight: 700;
+  margin: 0 0 14px;
+}
+
+.waitlist input[type="email"],
+.waitlist select {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg);
+  color: var(--fg);
+  font: inherit;
+}
+
+.waitlist .choice {
+  border: 0;
+  padding: 0;
+  margin: 0 0 14px;
+}
+
+.waitlist legend {
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.waitlist .choice label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-right: 10px;
+  padding: 10px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.waitlist .choice label:has(input:checked) {
+  border-color: var(--accent);
+}
+
+.waitlist input[type="radio"] {
+  accent-color: var(--accent);
+}
+
+.waitlist .opt {
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.waitlist .cta {
+  width: 100%;
+  border: 0;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.waitlist .cta:disabled {
+  opacity: 0.6;
+}
+
+.waitlist .hp {
+  position: absolute;
+  left: -9999px;
+}
+
+.note.small {
+  font-size: 0.88rem;
+}
+
+#wl-msg:empty {
+  display: none;
+}
+
+#wl-msg {
+  color: var(--fg);
+  text-align: center;
+}
+
+.again {
+  text-align: center;
+}
